@@ -1,0 +1,85 @@
+[
+  {
+    "name": "Crossing routes",
+    "scenario": {
+      "horizon_minutes": 60,
+      "rooms": [
+        {
+          "id": "Arrival hall",
+          "capacity": 6,
+          "dwell_minutes": 4
+        },
+        {
+          "id": "Light room",
+          "capacity": 3,
+          "dwell_minutes": 9
+        },
+        {
+          "id": "Sculpture",
+          "capacity": 5,
+          "dwell_minutes": 6
+        }
+      ],
+      "arrivals": [
+        {
+          "id": "early",
+          "minute": 0,
+          "count": 14,
+          "route": [
+            "Arrival hall",
+            "Light room",
+            "Sculpture"
+          ]
+        },
+        {
+          "id": "late",
+          "minute": 12,
+          "count": 10,
+          "route": [
+            "Arrival hall",
+            "Sculpture",
+            "Light room"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "Quiet morning",
+    "scenario": {
+      "horizon_minutes": 30,
+      "rooms": [
+        {
+          "id": "A",
+          "capacity": 4,
+          "dwell_minutes": 5
+        },
+        {
+          "id": "B",
+          "capacity": 4,
+          "dwell_minutes": 5
+        }
+      ],
+      "arrivals": [
+        {
+          "id": "morning",
+          "minute": 0,
+          "count": 4,
+          "route": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "id": "afternoon",
+          "minute": 12,
+          "count": 4,
+          "route": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    }
+  }
+]
